@@ -11,14 +11,14 @@
   },
   "license": "ISC",
   "devDependencies": {
-    "glob": "^10.3.12",
+    "glob": "^14.0.6",
     "gulp": "^5.0.0",
     "gulp-concat": "^2.6.1",
     "gulp-rename": "^2.0.0",
     "gulp-sass": "^5.1.0",
     "gulp-terser": "^2.1.0",
     "sass": "^1.75.0",
-    "sharp": "^0.33.3"
+    "sharp": "^0.35.5"
   },
   "dependencies": {
     "git": "^0.1.5"
